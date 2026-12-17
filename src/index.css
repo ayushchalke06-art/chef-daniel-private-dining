@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ivory text-obsidian font-sans antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+}
+
+/* Everything renders fully visible immediately — no scroll-reveal opacity animations */
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.hairline {
+  @apply border-champagne/25;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(100deg, #e8cf9a 0%, #c5a059 45%, #a8823f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+::selection {
+  background: #c5a059;
+  color: #141414;
+}
+
+input[type='date']::-webkit-calendar-picker-indicator {
+  opacity: 0.55;
+  filter: invert(0);
+}
